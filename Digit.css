@@ -1,0 +1,51 @@
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  display: inline-block;
+}
+
+h1 {
+  color: #333;
+}
+
+#fileInput {
+  margin: 15px 0;
+}
+
+#preview {
+  margin-top: 10px;
+  max-width: 200px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+
+#predictBtn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+#predictBtn:hover {
+  background: #333;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #007bff;
+}
